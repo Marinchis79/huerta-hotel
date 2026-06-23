@@ -1,0 +1,6 @@
+data/huerta.db
+__pycache__/
+*.pyc
+.streamlit/
+*.xlsx
+*.xlsm
